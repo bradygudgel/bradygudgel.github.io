@@ -49,6 +49,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .nav-submenu::before { content: ""; position: absolute; top: -8px; left: 0; width: 100%; height: 8px; }
 .nav-submenu a { display: block; padding: 9px 10px; font-size: .78rem; letter-spacing: 0; text-transform: none; white-space: nowrap; }
 .nav-group:hover .nav-submenu, .nav-group:focus-within .nav-submenu { display: block; }
+.site-nav [hidden] { display: none !important; }
 .site-nav:has(.nav-group:hover) .nav-group:focus-within:not(:hover) .nav-submenu { display: none; }
 .nav-group:hover > .nav-trigger, .nav-group:focus-within > .nav-trigger { color: var(--ink); background: var(--surface-raised); }
 .site-nav:has(.nav-group:hover) .nav-group:focus-within:not(:hover) > .nav-trigger:not([aria-current="page"]) { color: var(--muted); background: transparent; }
