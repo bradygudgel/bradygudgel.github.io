@@ -4,6 +4,12 @@ document.getElementById('menu-mobile').innerHTML = mobilemenu();
 // document.getElementById('header').innerHTML = head();
 document.getElementById('footer').innerHTML = footer();
 
+document.getElementById('menu-desktop').addEventListener('click', function(event) {
+  if (event.detail > 0 && event.target.matches('a.menu')) {
+    event.target.blur();
+  }
+});
+
 // Menu Toggle Desktop/Mobile
 // Get the element with class "mobilemenu1"
 var mobileMenu = document.querySelector(".mobilemenu1");
